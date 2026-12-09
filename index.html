@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chácaras selecionadas | Ricardo Félix — Campo Grande/MS</title>
+<meta name="description" content="Seleção de 5 chácaras na Chácara dos Poderes e na Chácara das Mansões, Campo Grande/MS: piscina, lago, nascente, de 3.600 m² a 2 hectares.">
+<meta name="theme-color" content="#0D0F12">
+<meta property="og:title" content="5 chácaras selecionadas para você — Campo Grande/MS">
+<meta property="og:description" content="Chácara dos Poderes e Chácara das Mansões: piscina, lago, nascente, de 3.600 m² a 2 hectares. Fotos e detalhes de cada uma.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ricardofelixms.github.io/chacaras-selecao/og-chacaras.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ricardofelixms.github.io/chacaras-selecao/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0D0F12;--ink-2:#15181D;--ink-3:#1D2127;
+  --cream:#F7F5F0;--cream-2:#EDE9E0;
+  --gold:#C5A059;--gold-2:#D9BC82;--gold-dim:rgba(197,160,89,.35);
+  --park:#1B3B2B;--park-2:#24503A;
+  --text:#E9E5DC;--muted:#9A968D;--ink-muted:#5E5A52;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  --max:1180px;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--text);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,8.5vw,56px);line-height:1.05;letter-spacing:-.01em}
+.h2 em{font-style:italic;color:var(--gold-2)}
+.lead{font-size:16px;color:var(--muted);max-width:580px}
+.rule{width:56px;height:1px;background:var(--gold);margin:22px 0}
+section{position:relative}
+.pad{padding:88px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:all .35s var(--ease);text-align:center;line-height:1.3}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-line{border:1px solid rgba(233,229,220,.35);color:var(--text)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold-2)}
+.btn-green{background:var(--park);color:var(--cream)}
+.btn-green:hover{background:var(--park-2)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* Header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:all .4s var(--ease);padding:14px 0}
+.hdr.scrolled{background:rgba(13,15,18,.74);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid rgba(197,160,89,.14);padding:9px 0}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;line-height:1}
+.logo-mark{width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:17px;color:var(--gold)}
+.logo-txt{font-family:var(--serif);font-size:19px;letter-spacing:.14em;color:var(--cream)}
+.logo-txt small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.24em;color:var(--muted);margin-top:4px;text-transform:uppercase}
+.hdr-cta{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold-2);padding:10px 14px;border-radius:2px;transition:.3s;white-space:nowrap;font-weight:500}
+.hdr-cta:hover{background:var(--gold);color:var(--ink)}
+
+/* Hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:120px 0 56px}
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;transform:scale(1.08);animation:heroZoom 18s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,18,.45) 0%,rgba(13,15,18,.05) 16%,rgba(13,15,18,.55) 32%,rgba(13,15,18,.9) 50%,rgba(13,15,18,.98) 100%)}
+@media (min-width:900px){.hero-bg::after{background:linear-gradient(90deg,rgba(13,15,18,.85) 0%,rgba(13,15,18,.45) 45%,rgba(13,15,18,0) 70%),linear-gradient(180deg,rgba(13,15,18,.35) 0%,transparent 20%,transparent 60%,rgba(13,15,18,.95) 100%)}}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2);border:1px solid var(--gold-dim);background:rgba(13,15,18,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:9px 14px;border-radius:2px;line-height:1.6;font-weight:500}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,10vw,80px);line-height:1.02;letter-spacing:-.015em;margin:22px 0 18px;max-width:880px;color:#fff}
+.hero h1 em{font-style:italic;color:var(--gold-2)}
+.hero p.sub{font-size:16px;color:#CFCAC0;max-width:600px}
+.hero-ctas{display:flex;flex-direction:column;gap:12px;margin-top:30px}
+@media (min-width:600px){.hero-ctas{flex-direction:row}}
+
+/* Números */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(197,160,89,.18);border:1px solid rgba(197,160,89,.18);margin-top:44px}
+.stat{background:var(--ink-2);padding:26px 18px}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(34px,8vw,48px);line-height:1;color:var(--cream)}
+.stat b small{font-size:.5em;color:var(--gold-2);margin-left:3px}
+.stat span{display:block;margin-top:10px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:860px){.stats{grid-template-columns:repeat(4,1fr)}}
+
+/* Destaques (texto + foto) */
+.feat{display:grid;gap:34px;align-items:center}
+.feat-img{position:relative;overflow:hidden;border-radius:2px}
+.feat-img img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s var(--ease)}
+.feat-img:hover img{transform:scale(1.04)}
+.feat-img::before{content:"";position:absolute;inset:14px;border:1px solid rgba(217,188,130,.45);z-index:1;pointer-events:none}
+@media (min-width:900px){.feat{grid-template-columns:1.1fr 1fr;gap:64px}.feat.rev .feat-img{order:2}}
+.light{background:var(--cream);color:var(--ink)}
+.light .lead{color:var(--ink-muted)}
+.light .h2 em{color:#9A7A3A}
+.light .eyebrow{color:#9A7A3A}
+
+/* Galeria */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:44px}
+.gal button{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:1/1;background:var(--ink-3)}
+.gal button img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s}
+.gal button:hover img{transform:scale(1.06);filter:brightness(1.06)}
+.gal button span{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#fff;text-align:left;background:linear-gradient(180deg,transparent,rgba(13,15,18,.85))}
+.gal .wide{grid-column:span 2;aspect-ratio:16/9}
+@media (min-width:860px){.gal{grid-template-columns:repeat(4,1fr);gap:10px}.gal .wide{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,9,11,.96);display:none;align-items:center;justify-content:center;flex-direction:column;padding:60px 10px}
+.lb.on{display:flex}
+.lb img{max-height:78vh;max-width:100%;object-fit:contain;border-radius:2px}
+.lb p{margin-top:14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-2)}
+.lb .x{position:absolute;top:14px;right:16px;font-size:34px;line-height:1;color:#fff;padding:8px}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);font-size:40px;color:#fff;padding:14px;opacity:.75}
+.lb .nav:hover{opacity:1;color:var(--gold-2)}
+.lb .prev{left:4px}.lb .next{right:4px}
+
+/* Lista de detalhes */
+.list{display:grid;gap:0;margin-top:40px;border-top:1px solid rgba(197,160,89,.2)}
+.list li{list-style:none;display:flex;gap:16px;align-items:baseline;padding:17px 0;border-bottom:1px solid rgba(197,160,89,.2);font-size:15.5px}
+.list li i{font-style:normal;font-family:var(--serif);font-size:15px;color:var(--gold);min-width:26px}
+@media (min-width:760px){.list{grid-template-columns:1fr 1fr;column-gap:56px}}
+
+/* Local */
+.loc{background:var(--park);overflow:hidden}
+.loc .wrap{display:grid;gap:30px}
+.loc .lead{color:#C6D2C9}
+.loc .eyebrow{color:var(--gold-2)}
+.pin{display:flex;gap:14px;align-items:flex-start;padding:22px;border:1px solid rgba(217,188,130,.35);background:rgba(13,15,18,.18)}
+.pin svg{width:26px;height:26px;color:var(--gold-2);flex:none;margin-top:3px}
+.pin b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--cream);line-height:1.15}
+.pin small{color:#C6D2C9;font-size:13.5px}
+@media (min-width:900px){.loc .wrap{grid-template-columns:1.2fr 1fr;align-items:center}}
+
+/* CTA final */
+.cta{text-align:center}
+.cta .h2{margin:0 auto;max-width:760px}
+.cta .lead{margin:20px auto 0}
+.cta .btns{display:flex;flex-direction:column;gap:12px;justify-content:center;margin-top:34px}
+@media (min-width:600px){.cta .btns{flex-direction:row}}
+.corretor{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:44px;color:var(--muted);font-size:13.5px}
+.corretor .logo-mark{width:46px;height:46px;font-size:22px}
+.corretor b{display:block;color:var(--cream);font-weight:500;font-size:15px}
+
+footer{border-top:1px solid rgba(197,160,89,.15);padding:34px 0 110px;font-size:12px;color:var(--muted);line-height:1.7}
+footer .wrap{display:grid;gap:12px}
+
+/* WhatsApp flutuante */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .3s var(--ease)}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:30px;height:30px;color:#fff}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-bg img{animation:none;transform:none}}
+
+.hero{min-height:88svh}
+.ixs{display:grid;gap:12px;margin-top:40px}
+.ix{position:relative;display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:rgba(21,24,29,.8);border:1px solid rgba(197,160,89,.22);padding:10px;border-radius:2px;transition:.3s}
+.ix:hover{border-color:var(--gold)}
+.ix img{width:110px;height:82px;object-fit:cover;border-radius:2px}
+.ix b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.2;color:var(--cream)}
+.ix small{color:var(--muted);font-size:12.5px}
+.ix .cod{position:absolute;left:14px;top:14px;font-size:9px;letter-spacing:.14em;background:var(--gold);color:var(--ink);padding:3px 6px;font-weight:600}
+@media (min-width:900px){.ixs{grid-template-columns:repeat(5,1fr)}.ix{grid-template-columns:1fr}.ix img{width:100%;height:130px}}
+.ch{border-top:1px solid rgba(197,160,89,.18)}
+.cover{position:relative;aspect-ratio:4/3;max-height:640px;width:100%;overflow:hidden}
+@media (min-width:900px){.cover{aspect-ratio:auto;height:min(72vh,640px)}}
+.cover img{width:100%;height:100%;object-fit:cover}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,15,18,.55))}
+.light .cover::after{background:linear-gradient(180deg,transparent 60%,rgba(247,245,240,.35))}
+.badge{position:absolute;z-index:1;left:22px;bottom:22px;background:var(--gold);color:var(--ink);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:10px 14px;border-radius:2px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.pad2{padding:56px 22px 80px}
+.row{display:grid;gap:24px;align-items:end}
+@media (min-width:900px){.row{grid-template-columns:1.4fr 1fr}}
+.price{border-left:2px solid var(--gold);padding-left:18px}
+.price small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.price b{font-family:var(--serif);font-weight:400;font-size:clamp(34px,8vw,46px);line-height:1.1}
+.light .price small{color:#9A7A3A}
+.obs{font-size:13.5px;color:var(--muted)}
+.light .obs{color:var(--ink-muted)}
+.light .stats{background:rgba(154,122,58,.25);border-color:rgba(154,122,58,.25)}
+.light .stat{background:var(--cream-2)}
+.light .stat b{color:var(--ink)}
+.light .stat b small{color:#9A7A3A}
+.light .stat span{color:var(--ink-muted)}
+.light .list,.light .list li{border-color:rgba(154,122,58,.3)}
+.light .list li i{color:#9A7A3A}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:36px}
+@media (min-width:600px){.btns{flex-direction:row}}
+.btn-line2{border:1px solid currentColor;opacity:.85}
+.btn-line2:hover{color:var(--gold-2);opacity:1}
+.light .btn-line2:hover{color:#9A7A3A}
+.cta{background:var(--ink-2)}
+@media (max-width:420px){.logo-txt small{letter-spacing:.14em}}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr"><div class="wrap">
+  <a href="#topo" class="logo"><span class="logo-mark">RF</span><span class="logo-txt">Ricardo Félix<small>Corretor · CRECI 15209</small></span></a>
+  <a href="#" class="hdr-cta" data-wa="Olá, Ricardo! Vi a seleção de chácaras e quero agendar uma visita.">Agendar visita</a>
+</div></header>
+
+<section class="hero" id="topo">
+  <div class="hero-bg"><img src="fotos/cl001-02.webp" alt="Piscina com jardim" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="tag">Seleção exclusiva · Campo Grande/MS</span>
+    <h1>Cinco chácaras <em>escolhidas para você.</em></h1>
+    <p class="sub">Na Chácara dos Poderes e na Chácara das Mansões, de 3.600 m² a 2 hectares. Toque em uma para ver as fotos e os detalhes.</p>
+    <div class="ixs"><a class="ix rv" href="#agf002"><img src="fotos/agf002-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF002</span><div><b>Chácara com piscina e área gourmet completa</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 900.000</span></small></div></a><a class="ix rv" href="#agf001"><img src="fotos/agf001-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF001</span><div><b>2 hectares com casa ampla, piscina e baias</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 980.000</span></small></div></a><a class="ix rv" href="#cl001"><img src="fotos/cl001-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. CL001</span><div><b>Luxo dentro da cidade, com piscina aquecida</b><small>Chácara dos Poderes · <span style="white-space:nowrap">R$ 1.299.000</span></small></div></a><a class="ix rv" href="#agf004"><img src="fotos/agf004-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF004</span><div><b>No asfalto, com nascente nos fundos</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 1.300.000</span></small></div></a><a class="ix rv" href="#agf003"><img src="fotos/agf003-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF003</span><div><b>2 hectares com lago, piscina e campo</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 1.350.000</span></small></div></a></div>
+  </div>
+</section>
+
+<section class="ch" id="agf002">
+  <div class="cover"><img src="fotos/agf002-01.webp" srcset="fotos/agf002-01-p.webp 720w, fotos/agf002-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF002</span></div>
+  <div class="wrap pad2">
+    <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
+    <h2 class="h2 rv">Chácara com piscina e <em>área gourmet completa</em></h2>
+    <div class="rule"></div>
+    <div class="row rv"><p class="lead">Casa térrea com varandas amplas, área gourmet com cozinha industrial e churrasqueira, piscina e campo de futebol. Pronta para morar ou receber a família.</p><div class="price"><small>Valor</small><b>R$ 900.000</b></div></div>
+    <div class="stats rv"><div class="stat"><b>5.000<small>m²</small></b><span>Área total</span></div><div class="stat"><b>345<small>m²</small></b><span>Área construída</span></div><div class="stat"><b>3<small></small></b><span>Quartos</span></div><div class="stat"><b>1<small></small></b><span>Piscina</span></div></div>
+    <div class="gal"><button class=wide data-k="AGF002" data-full="fotos/agf002-01.webp"><img src="fotos/agf002-01-p.webp" alt="Fachada" loading="lazy"><span>Fachada</span></button><button data-k="AGF002" data-full="fotos/agf002-02.webp"><img src="fotos/agf002-02-p.webp" alt="Varanda" loading="lazy"><span>Varanda</span></button><button data-k="AGF002" data-full="fotos/agf002-03.webp"><img src="fotos/agf002-03-p.webp" alt="Varanda com vista" loading="lazy"><span>Varanda com vista</span></button><button data-k="AGF002" data-full="fotos/agf002-04.webp"><img src="fotos/agf002-04-p.webp" alt="Cozinha gourmet" loading="lazy"><span>Cozinha gourmet</span></button><button data-k="AGF002" data-full="fotos/agf002-05.webp"><img src="fotos/agf002-05-p.webp" alt="Área de descanso" loading="lazy"><span>Área de descanso</span></button><button class=wide data-k="AGF002" data-full="fotos/agf002-06.webp"><img src="fotos/agf002-06-p.webp" alt="Área externa e piscina" loading="lazy"><span>Área externa e piscina</span></button><button data-k="AGF002" data-full="fotos/agf002-07.webp"><img src="fotos/agf002-07-p.webp" alt="Sala" loading="lazy"><span>Sala</span></button><button data-k="AGF002" data-full="fotos/agf002-08.webp"><img src="fotos/agf002-08-p.webp" alt="Sala de estar" loading="lazy"><span>Sala de estar</span></button><button data-k="AGF002" data-full="fotos/agf002-09.webp"><img src="fotos/agf002-09-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF002" data-full="fotos/agf002-10.webp"><img src="fotos/agf002-10-p.webp" alt="Banheiro" loading="lazy"><span>Banheiro</span></button><button data-k="AGF002" data-full="fotos/agf002-11.webp"><img src="fotos/agf002-11-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF002" data-full="fotos/agf002-12.webp"><img src="fotos/agf002-12-p.webp" alt="Área dos fundos" loading="lazy"><span>Área dos fundos</span></button></div>
+    <ul class="list rv"><li><i>01</i>Piscina</li><li><i>02</i>Churrasqueira</li><li><i>03</i>Cozinha industrial</li><li><i>04</i>Campo de futebol</li><li><i>05</i>Poço artesiano</li><li><i>06</i>Varandas amplas</li></ul>
+    <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF002 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF002</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF002 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
+  </div>
+</section>
+<section class="ch light" id="agf001">
+  <div class="cover"><img src="fotos/agf001-01.webp" srcset="fotos/agf001-01-p.webp 720w, fotos/agf001-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF001</span></div>
+  <div class="wrap pad2">
+    <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
+    <h2 class="h2 rv">2 hectares com casa ampla, <em>piscina e baias</em></h2>
+    <div class="rule"></div>
+    <div class="row rv"><p class="lead">Casa de dois pisos com 8 quartos, piscina com deck, casa de caseiro, curral, galpão e baias. Espaço de sobra para a família e para criação.</p><div class="price"><small>Valor</small><b>R$ 980.000</b></div></div>
+    <div class="stats rv"><div class="stat"><b>2<small>ha</small></b><span>20.000 m² de área</span></div><div class="stat"><b>400<small>m²</small></b><span>Área construída</span></div><div class="stat"><b>8<small></small></b><span>Quartos</span></div><div class="stat"><b>10<small></small></b><span>Vagas</span></div></div>
+    <div class="gal"><button class=wide data-k="AGF001" data-full="fotos/agf001-01.webp"><img src="fotos/agf001-01-p.webp" alt="Casa e piscina" loading="lazy"><span>Casa e piscina</span></button><button data-k="AGF001" data-full="fotos/agf001-02.webp"><img src="fotos/agf001-02-p.webp" alt="Piscina e deck" loading="lazy"><span>Piscina e deck</span></button><button data-k="AGF001" data-full="fotos/agf001-03.webp"><img src="fotos/agf001-03-p.webp" alt="Varanda" loading="lazy"><span>Varanda</span></button><button data-k="AGF001" data-full="fotos/agf001-04.webp"><img src="fotos/agf001-04-p.webp" alt="Cozinha" loading="lazy"><span>Cozinha</span></button><button data-k="AGF001" data-full="fotos/agf001-05.webp"><img src="fotos/agf001-05-p.webp" alt="Sala" loading="lazy"><span>Sala</span></button><button class=wide data-k="AGF001" data-full="fotos/agf001-06.webp"><img src="fotos/agf001-06-p.webp" alt="Suíte" loading="lazy"><span>Suíte</span></button><button data-k="AGF001" data-full="fotos/agf001-07.webp"><img src="fotos/agf001-07-p.webp" alt="Banheiro" loading="lazy"><span>Banheiro</span></button><button data-k="AGF001" data-full="fotos/agf001-08.webp"><img src="fotos/agf001-08-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF001" data-full="fotos/agf001-09.webp"><img src="fotos/agf001-09-p.webp" alt="Vista da sacada" loading="lazy"><span>Vista da sacada</span></button><button data-k="AGF001" data-full="fotos/agf001-10.webp"><img src="fotos/agf001-10-p.webp" alt="Galinheiro" loading="lazy"><span>Galinheiro</span></button><button data-k="AGF001" data-full="fotos/agf001-11.webp"><img src="fotos/agf001-11-p.webp" alt="Baias" loading="lazy"><span>Baias</span></button><button data-k="AGF001" data-full="fotos/agf001-12.webp"><img src="fotos/agf001-12-p.webp" alt="Jardim e gramado" loading="lazy"><span>Jardim e gramado</span></button></div>
+    <ul class="list rv"><li><i>01</i>Piscina com deck</li><li><i>02</i>Churrasqueira</li><li><i>03</i>Casa de caseiro</li><li><i>04</i>Curral e baias</li><li><i>05</i>Galpão</li><li><i>06</i>Poço artesiano</li><li><i>07</i>Pomar</li><li><i>08</i>10 vagas</li></ul>
+    <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF001 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF001</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF001 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
+  </div>
+</section>
+<section class="ch" id="cl001">
+  <div class="cover"><img src="fotos/cl001-01.webp" srcset="fotos/cl001-01-p.webp 720w, fotos/cl001-01.webp 1800w" sizes="100vw" alt="Chácara dos Poderes" loading="lazy"><span class="badge">Cód. CL001</span></div>
+  <div class="wrap pad2">
+    <p class="eyebrow rv">Chácara dos Poderes · Campo Grande/MS</p>
+    <h2 class="h2 rv">Luxo dentro da cidade, <em>com piscina aquecida</em></h2>
+    <div class="rule"></div>
+    <div class="row rv"><p class="lead">Projeto moderno com piscina aquecida e jardim central, salão de festas com bar, forno de pizza, churrasqueira e salão de jogos. Acabamento de alto padrão.</p><div class="price"><small>Valor</small><b>R$ 1.299.000</b><p class="obs">Aceita permuta (até 50%).</p></div></div>
+    <div class="stats rv"><div class="stat"><b>3.600<small>m²</small></b><span>Área total</span></div><div class="stat"><b>230<small>m²</small></b><span>Área construída</span></div><div class="stat"><b>2<small></small></b><span>Suítes</span></div><div class="stat"><b>3<small></small></b><span>Vagas</span></div></div>
+    <div class="gal"><button class=wide data-k="CL001" data-full="fotos/cl001-01.webp"><img src="fotos/cl001-01-p.webp" alt="Fachada e piscina" loading="lazy"><span>Fachada e piscina</span></button><button data-k="CL001" data-full="fotos/cl001-02.webp"><img src="fotos/cl001-02-p.webp" alt="Piscina com jardim" loading="lazy"><span>Piscina com jardim</span></button><button data-k="CL001" data-full="fotos/cl001-03.webp"><img src="fotos/cl001-03-p.webp" alt="Deck da piscina" loading="lazy"><span>Deck da piscina</span></button><button data-k="CL001" data-full="fotos/cl001-04.webp"><img src="fotos/cl001-04-p.webp" alt="Área externa" loading="lazy"><span>Área externa</span></button><button data-k="CL001" data-full="fotos/cl001-05.webp"><img src="fotos/cl001-05-p.webp" alt="Sala de estar" loading="lazy"><span>Sala de estar</span></button><button class=wide data-k="CL001" data-full="fotos/cl001-06.webp"><img src="fotos/cl001-06-p.webp" alt="Salão de festas" loading="lazy"><span>Salão de festas</span></button><button data-k="CL001" data-full="fotos/cl001-07.webp"><img src="fotos/cl001-07-p.webp" alt="Salão integrado" loading="lazy"><span>Salão integrado</span></button><button data-k="CL001" data-full="fotos/cl001-08.webp"><img src="fotos/cl001-08-p.webp" alt="Bar" loading="lazy"><span>Bar</span></button><button data-k="CL001" data-full="fotos/cl001-09.webp"><img src="fotos/cl001-09-p.webp" alt="Churrasqueira e forno" loading="lazy"><span>Churrasqueira e forno</span></button><button data-k="CL001" data-full="fotos/cl001-10.webp"><img src="fotos/cl001-10-p.webp" alt="Salão de jogos" loading="lazy"><span>Salão de jogos</span></button><button data-k="CL001" data-full="fotos/cl001-11.webp"><img src="fotos/cl001-11-p.webp" alt="Quadra de areia" loading="lazy"><span>Quadra de areia</span></button><button data-k="CL001" data-full="fotos/cl001-12.webp"><img src="fotos/cl001-12-p.webp" alt="Lavabo" loading="lazy"><span>Lavabo</span></button></div>
+    <ul class="list rv"><li><i>01</i>Piscina aquecida</li><li><i>02</i>Salão de festas com bar</li><li><i>03</i>Churrasqueira e forno de pizza</li><li><i>04</i>Salão de jogos</li><li><i>05</i>Campo de futebol</li><li><i>06</i>Quiosque</li><li><i>07</i>Playground</li><li><i>08</i>Pomar</li><li><i>09</i>Cozinha planejada</li><li><i>10</i>3 banheiros</li></ul>
+    <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. CL001 (Chácara dos Poderes). Quero agendar uma visita.">Agendar visita · Cód. CL001</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. CL001 (Chácara dos Poderes). Quero mais informações.">Mais informações</a></div>
+  </div>
+</section>
+<section class="ch light" id="agf004">
+  <div class="cover"><img src="fotos/agf004-01.webp" srcset="fotos/agf004-01-p.webp 720w, fotos/agf004-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF004</span></div>
+  <div class="wrap pad2">
+    <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
+    <h2 class="h2 rv">No asfalto, com <em>nascente nos fundos</em></h2>
+    <div class="rule"></div>
+    <div class="row rv"><p class="lead">Casa aconchegante cercada de jardim e mata, com lago, rio e nascente nos fundos. Galpão e oficina completam a estrutura. Acesso pelo asfalto.</p><div class="price"><small>Valor</small><b>R$ 1.300.000</b></div></div>
+    <div class="stats rv"><div class="stat"><b>14.275<small>m²</small></b><span>Área total</span></div><div class="stat"><b>430<small>m²</small></b><span>Área construída</span></div><div class="stat"><b>3<small></small></b><span>Suítes</span></div><div class="stat"><b>20<small></small></b><span>Vagas</span></div></div>
+    <div class="gal"><button class=wide data-k="AGF004" data-full="fotos/agf004-01.webp"><img src="fotos/agf004-01-p.webp" alt="Fachada" loading="lazy"><span>Fachada</span></button><button data-k="AGF004" data-full="fotos/agf004-02.webp"><img src="fotos/agf004-02-p.webp" alt="Varanda e jardim" loading="lazy"><span>Varanda e jardim</span></button><button data-k="AGF004" data-full="fotos/agf004-03.webp"><img src="fotos/agf004-03-p.webp" alt="Sala" loading="lazy"><span>Sala</span></button><button data-k="AGF004" data-full="fotos/agf004-04.webp"><img src="fotos/agf004-04-p.webp" alt="Sala de estar" loading="lazy"><span>Sala de estar</span></button><button data-k="AGF004" data-full="fotos/agf004-05.webp"><img src="fotos/agf004-05-p.webp" alt="Sala de jantar" loading="lazy"><span>Sala de jantar</span></button><button class=wide data-k="AGF004" data-full="fotos/agf004-06.webp"><img src="fotos/agf004-06-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF004" data-full="fotos/agf004-07.webp"><img src="fotos/agf004-07-p.webp" alt="Banheiro" loading="lazy"><span>Banheiro</span></button><button data-k="AGF004" data-full="fotos/agf004-08.webp"><img src="fotos/agf004-08-p.webp" alt="Sala de jogos" loading="lazy"><span>Sala de jogos</span></button><button data-k="AGF004" data-full="fotos/agf004-09.webp"><img src="fotos/agf004-09-p.webp" alt="Cozinha" loading="lazy"><span>Cozinha</span></button><button data-k="AGF004" data-full="fotos/agf004-10.webp"><img src="fotos/agf004-10-p.webp" alt="Jardim" loading="lazy"><span>Jardim</span></button><button data-k="AGF004" data-full="fotos/agf004-11.webp"><img src="fotos/agf004-11-p.webp" alt="Caminho e quiosque" loading="lazy"><span>Caminho e quiosque</span></button><button data-k="AGF004" data-full="fotos/agf004-12.webp"><img src="fotos/agf004-12-p.webp" alt="Mata e nascente" loading="lazy"><span>Mata e nascente</span></button></div>
+    <ul class="list rv"><li><i>01</i>Acesso pelo asfalto</li><li><i>02</i>Nascente nos fundos</li><li><i>03</i>Lago</li><li><i>04</i>Rio</li><li><i>05</i>Galpão</li><li><i>06</i>Oficina</li><li><i>07</i>Poço artesiano</li><li><i>08</i>20 vagas</li></ul>
+    <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF004 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF004</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF004 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
+  </div>
+</section>
+<section class="ch" id="agf003">
+  <div class="cover"><img src="fotos/agf003-01.webp" srcset="fotos/agf003-01-p.webp 720w, fotos/agf003-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF003</span></div>
+  <div class="wrap pad2">
+    <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
+    <h2 class="h2 rv">2 hectares com <em>lago, piscina e campo</em></h2>
+    <div class="rule"></div>
+    <div class="row rv"><p class="lead">Área gourmet envidraçada, piscina, quiosque, campo de futebol e lago. Alamedas de árvores e casa de caseiro: ideal para lazer e descanso.</p><div class="price"><small>Valor</small><b>R$ 1.350.000</b></div></div>
+    <div class="stats rv"><div class="stat"><b>2<small>ha</small></b><span>20.000 m² de área</span></div><div class="stat"><b>1<small></small></b><span>Lago</span></div><div class="stat"><b>1<small></small></b><span>Piscina</span></div><div class="stat"><b>1<small></small></b><span>Campo de futebol</span></div></div>
+    <div class="gal"><button class=wide data-k="AGF003" data-full="fotos/agf003-01.webp"><img src="fotos/agf003-01-p.webp" alt="Piscina" loading="lazy"><span>Piscina</span></button><button data-k="AGF003" data-full="fotos/agf003-02.webp"><img src="fotos/agf003-02-p.webp" alt="Varanda envidraçada" loading="lazy"><span>Varanda envidraçada</span></button><button data-k="AGF003" data-full="fotos/agf003-03.webp"><img src="fotos/agf003-03-p.webp" alt="Área gourmet" loading="lazy"><span>Área gourmet</span></button><button data-k="AGF003" data-full="fotos/agf003-04.webp"><img src="fotos/agf003-04-p.webp" alt="Sala" loading="lazy"><span>Sala</span></button><button data-k="AGF003" data-full="fotos/agf003-05.webp"><img src="fotos/agf003-05-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button class=wide data-k="AGF003" data-full="fotos/agf003-06.webp"><img src="fotos/agf003-06-p.webp" alt="Banheiro" loading="lazy"><span>Banheiro</span></button><button data-k="AGF003" data-full="fotos/agf003-07.webp"><img src="fotos/agf003-07-p.webp" alt="Cozinha" loading="lazy"><span>Cozinha</span></button><button data-k="AGF003" data-full="fotos/agf003-08.webp"><img src="fotos/agf003-08-p.webp" alt="Balanço e campo" loading="lazy"><span>Balanço e campo</span></button><button data-k="AGF003" data-full="fotos/agf003-09.webp"><img src="fotos/agf003-09-p.webp" alt="Balanço sob as árvores" loading="lazy"><span>Balanço sob as árvores</span></button><button data-k="AGF003" data-full="fotos/agf003-10.webp"><img src="fotos/agf003-10-p.webp" alt="Piscina" loading="lazy"><span>Piscina</span></button><button data-k="AGF003" data-full="fotos/agf003-11.webp"><img src="fotos/agf003-11-p.webp" alt="Lago" loading="lazy"><span>Lago</span></button><button data-k="AGF003" data-full="fotos/agf003-12.webp"><img src="fotos/agf003-12-p.webp" alt="Alameda de árvores" loading="lazy"><span>Alameda de árvores</span></button></div>
+    <ul class="list rv"><li><i>01</i>Piscina</li><li><i>02</i>Lago</li><li><i>03</i>Campo de futebol</li><li><i>04</i>Quiosque</li><li><i>05</i>Área gourmet envidraçada</li><li><i>06</i>Casa de caseiro</li><li><i>07</i>Poço artesiano</li></ul>
+    <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF003 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF003</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF003 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
+  </div>
+</section>
+<section class="pad cta">
+  <div class="wrap">
+    <p class="eyebrow rv">Visita</p>
+    <h2 class="h2 rv">Qual delas você quer <em>conhecer pessoalmente?</em></h2>
+    <p class="lead rv">Me diga o código da chácara (ex.: Cód. CL001) e eu agendo a visita com hora marcada.</p>
+    <div class="btns rv" style="justify-content:center"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Vi a seleção de chácaras e quero agendar uma visita.">Agendar visita pelo WhatsApp</a></div>
+    <div class="corretor rv"><span class="logo-mark">RF</span><div><b>Ricardo Félix</b>CRECI 15209 · FX Negócios Imobiliários<br>(67) 99100-5477 · @ricardofelixms</div></div>
+  </div>
+</section>
+<footer><div class="wrap">
+  <p>Ricardo Félix · CRECI 15209 · FX Negócios Imobiliários · CRECI-PJ 18386 · Campo Grande/MS</p>
+  <p>Imóveis sujeitos a disponibilidade e confirmação de dados e valores. Fotos tratadas para apresentação; mobiliário e decoração podem não fazer parte da venda.</p>
+</div></footer>
+<a href="#" class="fab" aria-label="Falar no WhatsApp" data-wa="Olá, Ricardo! Vi a seleção de chácaras."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="x" aria-label="Fechar">×</button><button class="nav prev" aria-label="Anterior">‹</button><img alt=""><p></p><button class="nav next" aria-label="Próxima">›</button>
+</div>
+<script>
+const WA='5567991005477';
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const hdr=document.getElementById('hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lt=lb.querySelector('p');let set=[],cur=0;
+function show(i){cur=(i+set.length)%set.length;const b=set[cur];li.src=b.dataset.full;lt.textContent='Cód. '+b.dataset.k+' · '+b.querySelector('span').textContent+'  ·  '+(cur+1)+'/'+set.length;lb.classList.add('on');document.body.style.overflow='hidden'}
+function hide(){lb.classList.remove('on');document.body.style.overflow=''}
+document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{set=[...document.querySelectorAll('.gal button[data-k="'+b.dataset.k+'"]')];show(set.indexOf(b))}));
+lb.querySelector('.x').onclick=hide;lb.querySelector('.prev').onclick=e=>{e.stopPropagation();show(cur-1)};lb.querySelector('.next').onclick=e=>{e.stopPropagation();show(cur+1)};
+lb.addEventListener('click',e=>{if(e.target===lb)hide()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
+</script>
+</body>
+</html>
