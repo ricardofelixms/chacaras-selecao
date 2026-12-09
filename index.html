@@ -156,7 +156,13 @@ footer .wrap{display:grid;gap:12px}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-bg img{animation:none;transform:none}}
 
 .hero{min-height:88svh}
-.ixs{display:grid;gap:12px;margin-top:40px}
+.ixs{display:grid;gap:12px;margin-top:22px}
+.sel{background:var(--ink-2,#15181D);padding:54px 0 64px;border-top:1px solid rgba(197,160,89,.18)}
+.hero-bg img{object-position:74% 0%}
+.hero{align-items:flex-start;padding-top:150px}
+@media (max-width:899px){.hero{padding-top:118px}.hero-bg::after{background:linear-gradient(180deg,rgba(13,15,18,.6) 0%,rgba(13,15,18,.45) 48%,rgba(13,15,18,0) 66%,rgba(13,15,18,.3) 100%)}.hero{min-height:80svh}}
+.hero h1,.hero .sub{text-shadow:0 2px 22px rgba(0,0,0,.6),0 1px 3px rgba(0,0,0,.5)}
+@media (min-width:900px){.hero-bg::after{background:linear-gradient(90deg,rgba(13,15,18,.5) 0%,rgba(13,15,18,.15) 40%,rgba(13,15,18,0) 58%),linear-gradient(180deg,rgba(13,15,18,.35) 0%,rgba(13,15,18,.1) 40%,rgba(13,15,18,0) 55%,rgba(13,15,18,.3) 100%)}}
 .ix{position:relative;display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:rgba(21,24,29,.8);border:1px solid rgba(197,160,89,.22);padding:10px;border-radius:2px;transition:.3s}
 .ix:hover{border-color:var(--gold)}
 .ix img{width:110px;height:82px;object-fit:cover;border-radius:2px}
@@ -203,29 +209,21 @@ footer .wrap{display:grid;gap:12px}
 </div></header>
 
 <section class="hero" id="topo">
-  <div class="hero-bg"><img src="fotos/cl001-02.webp" alt="Piscina com jardim" fetchpriority="high"></div>
+  <div class="hero-bg"><img src="fotos/capa-agf001.webp" srcset="fotos/capa-agf001-p.webp 1000w, fotos/capa-agf001.webp 2200w" sizes="100vw" alt="Jardim e gramado com a casa ao fundo" fetchpriority="high"></div>
   <div class="wrap">
     <span class="tag">Seleção exclusiva · Campo Grande/MS</span>
     <h1>Cinco chácaras <em>escolhidas para você.</em></h1>
-    <p class="sub">Na Chácara dos Poderes e na Chácara das Mansões, de 3.600 m² a 2 hectares. Toque em uma para ver as fotos e os detalhes.</p>
-    <div class="ixs"><a class="ix rv" href="#agf002"><img src="fotos/agf002-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF002</span><div><b>Chácara com piscina e área gourmet completa</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 900.000</span></small></div></a><a class="ix rv" href="#agf001"><img src="fotos/agf001-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF001</span><div><b>2 hectares com casa ampla, piscina e baias</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 980.000</span></small></div></a><a class="ix rv" href="#cl001"><img src="fotos/cl001-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. CL001</span><div><b>Luxo dentro da cidade, com piscina aquecida</b><small>Chácara dos Poderes · <span style="white-space:nowrap">R$ 1.299.000</span></small></div></a><a class="ix rv" href="#agf004"><img src="fotos/agf004-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF004</span><div><b>No asfalto, com nascente nos fundos</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 1.300.000</span></small></div></a><a class="ix rv" href="#agf003"><img src="fotos/agf003-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF003</span><div><b>2 hectares com lago, piscina e campo</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 1.350.000</span></small></div></a></div>
+    <p class="sub">Na Chácara dos Poderes e na Chácara das Mansões, de 3.600 m² a 2 hectares. Role para ver as cinco, com fotos e detalhes.</p>
+  </div>
+</section>
+<section class="sel" id="selecao">
+  <div class="wrap">
+    <p class="eyebrow rv">A seleção</p>
+    <div class="ixs"><a class="ix rv" href="#agf001"><img src="fotos/agf001-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF001</span><div><b>2 hectares com casa ampla, piscina e baias</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 980.000</span></small></div></a><a class="ix rv" href="#cl001"><img src="fotos/cl001-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. CL001</span><div><b>Luxo dentro da cidade, com piscina aquecida</b><small>Chácara dos Poderes · <span style="white-space:nowrap">R$ 1.299.000</span></small></div></a><a class="ix rv" href="#agf004"><img src="fotos/agf004-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF004</span><div><b>No asfalto, com nascente nos fundos</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 1.300.000</span></small></div></a><a class="ix rv" href="#agf003"><img src="fotos/agf003-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF003</span><div><b>2 hectares com lago, piscina e campo</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 1.350.000</span></small></div></a><a class="ix rv" href="#agf002"><img src="fotos/agf002-01-p.webp" alt="" loading="lazy"><span class="cod">Cód. AGF002</span><div><b>Chácara com piscina e área gourmet completa</b><small>Chácara das Mansões · <span style="white-space:nowrap">R$ 900.000</span></small></div></a></div>
   </div>
 </section>
 
-<section class="ch" id="agf002">
-  <div class="cover"><img src="fotos/agf002-01.webp" srcset="fotos/agf002-01-p.webp 720w, fotos/agf002-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF002</span></div>
-  <div class="wrap pad2">
-    <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
-    <h2 class="h2 rv">Chácara com piscina e <em>área gourmet completa</em></h2>
-    <div class="rule"></div>
-    <div class="row rv"><p class="lead">Casa térrea com varandas amplas, área gourmet com cozinha industrial e churrasqueira, piscina e campo de futebol. Pronta para morar ou receber a família.</p><div class="price"><small>Valor</small><b>R$ 900.000</b></div></div>
-    <div class="stats rv"><div class="stat"><b>5.000<small>m²</small></b><span>Área total</span></div><div class="stat"><b>345<small>m²</small></b><span>Área construída</span></div><div class="stat"><b>3<small></small></b><span>Quartos</span></div><div class="stat"><b>1<small></small></b><span>Piscina</span></div></div>
-    <div class="gal"><button class=wide data-k="AGF002" data-full="fotos/agf002-01.webp"><img src="fotos/agf002-01-p.webp" alt="Fachada" loading="lazy"><span>Fachada</span></button><button data-k="AGF002" data-full="fotos/agf002-02.webp"><img src="fotos/agf002-02-p.webp" alt="Varanda" loading="lazy"><span>Varanda</span></button><button data-k="AGF002" data-full="fotos/agf002-03.webp"><img src="fotos/agf002-03-p.webp" alt="Varanda com vista" loading="lazy"><span>Varanda com vista</span></button><button data-k="AGF002" data-full="fotos/agf002-04.webp"><img src="fotos/agf002-04-p.webp" alt="Cozinha gourmet" loading="lazy"><span>Cozinha gourmet</span></button><button data-k="AGF002" data-full="fotos/agf002-05.webp"><img src="fotos/agf002-05-p.webp" alt="Área de descanso" loading="lazy"><span>Área de descanso</span></button><button class=wide data-k="AGF002" data-full="fotos/agf002-06.webp"><img src="fotos/agf002-06-p.webp" alt="Área externa e piscina" loading="lazy"><span>Área externa e piscina</span></button><button data-k="AGF002" data-full="fotos/agf002-07.webp"><img src="fotos/agf002-07-p.webp" alt="Sala" loading="lazy"><span>Sala</span></button><button data-k="AGF002" data-full="fotos/agf002-08.webp"><img src="fotos/agf002-08-p.webp" alt="Sala de estar" loading="lazy"><span>Sala de estar</span></button><button data-k="AGF002" data-full="fotos/agf002-09.webp"><img src="fotos/agf002-09-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF002" data-full="fotos/agf002-10.webp"><img src="fotos/agf002-10-p.webp" alt="Banheiro" loading="lazy"><span>Banheiro</span></button><button data-k="AGF002" data-full="fotos/agf002-11.webp"><img src="fotos/agf002-11-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF002" data-full="fotos/agf002-12.webp"><img src="fotos/agf002-12-p.webp" alt="Área dos fundos" loading="lazy"><span>Área dos fundos</span></button></div>
-    <ul class="list rv"><li><i>01</i>Piscina</li><li><i>02</i>Churrasqueira</li><li><i>03</i>Cozinha industrial</li><li><i>04</i>Campo de futebol</li><li><i>05</i>Poço artesiano</li><li><i>06</i>Varandas amplas</li></ul>
-    <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF002 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF002</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF002 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
-  </div>
-</section>
-<section class="ch light" id="agf001">
+<section class="ch" id="agf001">
   <div class="cover"><img src="fotos/agf001-01.webp" srcset="fotos/agf001-01-p.webp 720w, fotos/agf001-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF001</span></div>
   <div class="wrap pad2">
     <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
@@ -238,7 +236,7 @@ footer .wrap{display:grid;gap:12px}
     <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF001 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF001</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF001 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
   </div>
 </section>
-<section class="ch" id="cl001">
+<section class="ch light" id="cl001">
   <div class="cover"><img src="fotos/cl001-01.webp" srcset="fotos/cl001-01-p.webp 720w, fotos/cl001-01.webp 1800w" sizes="100vw" alt="Chácara dos Poderes" loading="lazy"><span class="badge">Cód. CL001</span></div>
   <div class="wrap pad2">
     <p class="eyebrow rv">Chácara dos Poderes · Campo Grande/MS</p>
@@ -251,7 +249,7 @@ footer .wrap{display:grid;gap:12px}
     <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. CL001 (Chácara dos Poderes). Quero agendar uma visita.">Agendar visita · Cód. CL001</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. CL001 (Chácara dos Poderes). Quero mais informações.">Mais informações</a></div>
   </div>
 </section>
-<section class="ch light" id="agf004">
+<section class="ch" id="agf004">
   <div class="cover"><img src="fotos/agf004-01.webp" srcset="fotos/agf004-01-p.webp 720w, fotos/agf004-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF004</span></div>
   <div class="wrap pad2">
     <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
@@ -264,7 +262,7 @@ footer .wrap{display:grid;gap:12px}
     <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF004 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF004</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF004 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
   </div>
 </section>
-<section class="ch" id="agf003">
+<section class="ch light" id="agf003">
   <div class="cover"><img src="fotos/agf003-01.webp" srcset="fotos/agf003-01-p.webp 720w, fotos/agf003-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF003</span></div>
   <div class="wrap pad2">
     <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
@@ -275,6 +273,19 @@ footer .wrap{display:grid;gap:12px}
     <div class="gal"><button class=wide data-k="AGF003" data-full="fotos/agf003-01.webp"><img src="fotos/agf003-01-p.webp" alt="Piscina" loading="lazy"><span>Piscina</span></button><button data-k="AGF003" data-full="fotos/agf003-02.webp"><img src="fotos/agf003-02-p.webp" alt="Varanda envidraçada" loading="lazy"><span>Varanda envidraçada</span></button><button data-k="AGF003" data-full="fotos/agf003-03.webp"><img src="fotos/agf003-03-p.webp" alt="Área gourmet" loading="lazy"><span>Área gourmet</span></button><button data-k="AGF003" data-full="fotos/agf003-04.webp"><img src="fotos/agf003-04-p.webp" alt="Sala" loading="lazy"><span>Sala</span></button><button data-k="AGF003" data-full="fotos/agf003-05.webp"><img src="fotos/agf003-05-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button class=wide data-k="AGF003" data-full="fotos/agf003-06.webp"><img src="fotos/agf003-06-p.webp" alt="Banheiro" loading="lazy"><span>Banheiro</span></button><button data-k="AGF003" data-full="fotos/agf003-07.webp"><img src="fotos/agf003-07-p.webp" alt="Cozinha" loading="lazy"><span>Cozinha</span></button><button data-k="AGF003" data-full="fotos/agf003-08.webp"><img src="fotos/agf003-08-p.webp" alt="Balanço e campo" loading="lazy"><span>Balanço e campo</span></button><button data-k="AGF003" data-full="fotos/agf003-09.webp"><img src="fotos/agf003-09-p.webp" alt="Balanço sob as árvores" loading="lazy"><span>Balanço sob as árvores</span></button><button data-k="AGF003" data-full="fotos/agf003-10.webp"><img src="fotos/agf003-10-p.webp" alt="Piscina" loading="lazy"><span>Piscina</span></button><button data-k="AGF003" data-full="fotos/agf003-11.webp"><img src="fotos/agf003-11-p.webp" alt="Lago" loading="lazy"><span>Lago</span></button><button data-k="AGF003" data-full="fotos/agf003-12.webp"><img src="fotos/agf003-12-p.webp" alt="Alameda de árvores" loading="lazy"><span>Alameda de árvores</span></button></div>
     <ul class="list rv"><li><i>01</i>Piscina</li><li><i>02</i>Lago</li><li><i>03</i>Campo de futebol</li><li><i>04</i>Quiosque</li><li><i>05</i>Área gourmet envidraçada</li><li><i>06</i>Casa de caseiro</li><li><i>07</i>Poço artesiano</li></ul>
     <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF003 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF003</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF003 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
+  </div>
+</section>
+<section class="ch" id="agf002">
+  <div class="cover"><img src="fotos/agf002-01.webp" srcset="fotos/agf002-01-p.webp 720w, fotos/agf002-01.webp 1800w" sizes="100vw" alt="Chácara das Mansões" loading="lazy"><span class="badge">Cód. AGF002</span></div>
+  <div class="wrap pad2">
+    <p class="eyebrow rv">Chácara das Mansões · Campo Grande/MS</p>
+    <h2 class="h2 rv">Chácara com piscina e <em>área gourmet completa</em></h2>
+    <div class="rule"></div>
+    <div class="row rv"><p class="lead">Casa térrea com varandas amplas, área gourmet com cozinha industrial e churrasqueira, piscina e campo de futebol. Pronta para morar ou receber a família.</p><div class="price"><small>Valor</small><b>R$ 900.000</b></div></div>
+    <div class="stats rv"><div class="stat"><b>5.000<small>m²</small></b><span>Área total</span></div><div class="stat"><b>345<small>m²</small></b><span>Área construída</span></div><div class="stat"><b>3<small></small></b><span>Quartos</span></div><div class="stat"><b>1<small></small></b><span>Piscina</span></div></div>
+    <div class="gal"><button class=wide data-k="AGF002" data-full="fotos/agf002-01.webp"><img src="fotos/agf002-01-p.webp" alt="Fachada" loading="lazy"><span>Fachada</span></button><button data-k="AGF002" data-full="fotos/agf002-02.webp"><img src="fotos/agf002-02-p.webp" alt="Varanda" loading="lazy"><span>Varanda</span></button><button data-k="AGF002" data-full="fotos/agf002-03.webp"><img src="fotos/agf002-03-p.webp" alt="Varanda com vista" loading="lazy"><span>Varanda com vista</span></button><button data-k="AGF002" data-full="fotos/agf002-04.webp"><img src="fotos/agf002-04-p.webp" alt="Cozinha gourmet" loading="lazy"><span>Cozinha gourmet</span></button><button data-k="AGF002" data-full="fotos/agf002-05.webp"><img src="fotos/agf002-05-p.webp" alt="Área de descanso" loading="lazy"><span>Área de descanso</span></button><button class=wide data-k="AGF002" data-full="fotos/agf002-06.webp"><img src="fotos/agf002-06-p.webp" alt="Área externa e piscina" loading="lazy"><span>Área externa e piscina</span></button><button data-k="AGF002" data-full="fotos/agf002-07.webp"><img src="fotos/agf002-07-p.webp" alt="Sala" loading="lazy"><span>Sala</span></button><button data-k="AGF002" data-full="fotos/agf002-08.webp"><img src="fotos/agf002-08-p.webp" alt="Sala de estar" loading="lazy"><span>Sala de estar</span></button><button data-k="AGF002" data-full="fotos/agf002-09.webp"><img src="fotos/agf002-09-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF002" data-full="fotos/agf002-10.webp"><img src="fotos/agf002-10-p.webp" alt="Banheiro" loading="lazy"><span>Banheiro</span></button><button data-k="AGF002" data-full="fotos/agf002-11.webp"><img src="fotos/agf002-11-p.webp" alt="Quarto" loading="lazy"><span>Quarto</span></button><button data-k="AGF002" data-full="fotos/agf002-12.webp"><img src="fotos/agf002-12-p.webp" alt="Área dos fundos" loading="lazy"><span>Área dos fundos</span></button></div>
+    <ul class="list rv"><li><i>01</i>Piscina</li><li><i>02</i>Churrasqueira</li><li><i>03</i>Cozinha industrial</li><li><i>04</i>Campo de futebol</li><li><i>05</i>Poço artesiano</li><li><i>06</i>Varandas amplas</li></ul>
+    <div class="btns rv"><a href="#" class="btn btn-gold" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF002 (Chácara das Mansões). Quero agendar uma visita.">Agendar visita · Cód. AGF002</a><a href="#" class="btn btn-line2" data-wa="Olá, Ricardo! Tenho interesse na chácara Cód. AGF002 (Chácara das Mansões). Quero mais informações.">Mais informações</a></div>
   </div>
 </section>
 <section class="pad cta">
